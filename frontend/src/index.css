@@ -1,0 +1,38 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+body { @apply bg-slate-50 text-slate-800 dark:bg-night-950 dark:text-slate-100 font-sans antialiased; }
+.dark body {
+  background-color: #050814;
+  background-image:
+    radial-gradient(1100px 540px at 50% -10%, rgba(45, 96, 224, 0.16), transparent 62%),
+    radial-gradient(700px 420px at 85% 15%, rgba(29, 78, 216, 0.08), transparent 60%);
+  background-attachment: fixed;
+}
+.card {
+  @apply rounded-xl border border-slate-200 bg-white p-4 shadow-sm dark:border-slate-400/[0.13] dark:shadow-none;
+}
+.dark .card {
+  background: linear-gradient(180deg, rgba(21, 30, 56, 0.96) 0%, rgba(12, 18, 36, 0.98) 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06), 0 14px 32px -12px rgba(2, 6, 23, 0.75);
+}
+.card-sub {
+  @apply rounded-xl border border-slate-200/80 bg-slate-50/70 dark:border-slate-400/[0.11] dark:bg-[#0b1224]/85;
+}
+.dark .card-sub {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+.btn {
+  @apply inline-flex items-center gap-2 rounded-xl bg-blue-600 px-3.5 py-2 text-xs sm:text-sm font-semibold text-white transition hover:bg-blue-500 disabled:opacity-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 6px 18px -6px rgba(37, 99, 235, 0.55);
+}
+.btn-ghost {
+  @apply inline-flex items-center gap-1.5 rounded-xl border border-slate-300 bg-white/70 px-3 py-1.5 text-xs font-medium text-slate-700 transition hover:bg-slate-100 dark:border-slate-400/20 dark:bg-[#131c35]/70 dark:text-slate-200 dark:hover:border-slate-300/30 dark:hover:bg-[#1a2647];
+}
+.icon-btn {
+  @apply grid h-8 w-8 place-items-center rounded-lg border border-slate-300 bg-white/70 text-slate-700 transition hover:bg-slate-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-blue-400 dark:border-slate-400/[0.15] dark:bg-[#121a31]/90 dark:text-slate-300 dark:hover:border-slate-300/30 dark:hover:bg-[#192444] dark:hover:text-white;
+}
+.dark .icon-btn {
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.05);
+}
+.input { @apply w-full rounded-xl border border-slate-300 bg-transparent px-3 py-2 text-sm dark:border-slate-400/20 dark:bg-[#0b1224]/60 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+.input option { @apply text-slate-800; }
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
